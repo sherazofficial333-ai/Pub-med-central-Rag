@@ -1,48 +1,4 @@
--- PMC RAG  |  PostgreSQL 18  |  Phase 2
--- Open the existing pmc_rag database. At the psql prompt run this file:
---   \i 'C:/Users/shera/Desktop/project/PMC_RAG_Phase1/pmc_rag.sql'
--- Or open the whole file in the pgAdmin Query Tool for pmc_rag and run it.
--- All data is embedded. No CSV paths, passwords, extensions or internet required.
--- The SQL is ASCII with Unicode escape sequences for Windows terminals.
---
--- 345 article references, 3542 source paragraphs, 961 Q&A records, 801 dialogues.
--- Only papers and source passages belong in the retrieval corpus.
--- Question and dialogue examples are research evaluation data.
--- Chat history and model embeddings start empty. Embeddings use native real[].
--- This import preserves existing rows. A conflicting snapshot aborts the transaction.
--- If an error leaves a failed transaction in your SQL editor, issue ROLLBACK.
---
--- The source URLs, authors and article licenses are recorded in public.articles.
--- Evidence Inference: https://github.com/jayded/evidence-inference/tree/a661e8c14f973398380c8865cf2f27a535aaaf6d
--- Dataset publications: https://aclanthology.org/N19-1371/ and https://aclanthology.org/2020.bionlp-1.13/
--- Q&A and dialogue wording was derived from annotations for this project.
--- Original project files and their SHA-256 digests
--- PMC_Article_References_5MB.csv  09655b560f840aae7f6ff513d9b755d8c8e2185c4ff3995815d52cfbea725cea
--- PMC_Dialogues_5MB.jsonl  7395521be0985980f5a5dead7c8c7032c25ea9f29991aaa7c19ab3a52b95e3d2
--- PMC_Passages.jsonl  68b68fd61045f6990cdbc43634f9eb6dc876a1467fe95f397e5a395b10bee317
--- PMC_Question_Answers_5MB.jsonl  f24ef170a881109e40dbb7a4601d59a5458003f6b49c8aa04d0af9e274c7f575
---
--- MIT License
--- 
--- Copyright (c) 2019 Eric Lehman, Jay DeYoung, Regina Barzilay, Byron C. Wallace
--- 
--- Permission is hereby granted, free of charge, to any person obtaining a copy
--- of this software and associated documentation files (the "Software"), to deal
--- in the Software without restriction, including without limitation the rights
--- to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
--- copies of the Software, and to permit persons to whom the Software is
--- furnished to do so, subject to the following conditions:
--- 
--- The above copyright notice and this permission notice shall be included in all
--- copies or substantial portions of the Software.
--- 
--- THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
--- IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
--- FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
--- AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
--- LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
--- OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
--- SOFTWARE.
+1122-- PMC RAG  |  PostgreSQL 18  |  Phase 2
 
 BEGIN;
 SET LOCAL standard_conforming_strings = on;

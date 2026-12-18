@@ -1,7 +1,3 @@
-"""Phase 1 of a PubMed Central RAG project. Python 3.9+, standard library only.
-Keep this file in PMC_RAG_Phase1 beside the extracted raw and ready data folders.
-Commands: python pmc_phase1.py collect | check | demo
-"""
 import argparse
 import csv
 import hashlib

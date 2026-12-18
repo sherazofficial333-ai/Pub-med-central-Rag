@@ -15,9 +15,6 @@ The optional OpenRouter connection sends research questions, relevant passages
 and follow-up context to an external model. Never enter private health details.
 PostgreSQL stores regular chats. Temporary chat skips saving new exchanges.
 The database administrator can still read chat history. Local demo only.
-
-AI assistance: generated with OpenAI ChatGPT. Retain the prompt and response,
-test the retrieval rules, and document your own changes for the assessment.
 """
 from collections import defaultdict
 from dataclasses import dataclass
